@@ -5,21 +5,21 @@
 class Wardgate < Formula
   desc "API gateway for AI agents - server"
   homepage "https://github.com/wardgate/wardgate"
-  version "0.19.0"
+  version "0.20.0"
   license "AGPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate_0.19.0_darwin_amd64.tar.gz"
-      sha256 "ac289678286e9c4ad0b58345990d8f6b10067d057b2d8ec061a4340bc83955bb"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.20.0/wardgate_0.20.0_darwin_amd64.tar.gz"
+      sha256 "faf62a8c66f1fcd1c305bd843b81be5cc955dde76502ea81727c6ab8ab292e0a"
 
       define_method(:install) do
         bin.install "wardgate"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate_0.19.0_darwin_arm64.tar.gz"
-      sha256 "7bb3ba959878d24c1a4d7d3c9c5001bc6a0595b600272e941349baa698078ec8"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.20.0/wardgate_0.20.0_darwin_arm64.tar.gz"
+      sha256 "274371734c2b0b740ab81365764f3fbb61e2d532234cdfeb6b76f3e24d022927"
 
       define_method(:install) do
         bin.install "wardgate"
@@ -29,15 +29,15 @@ class Wardgate < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate_0.19.0_linux_amd64.tar.gz"
-      sha256 "edf14f47a8518f0eaa1fb5049818586f238e0b6c92679c54ee6eebd0cd35bf39"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.20.0/wardgate_0.20.0_linux_amd64.tar.gz"
+      sha256 "3a2c38b2848818c2c5005d62e35550f79934b324d873cbea9d8d0fc633cdaf26"
       define_method(:install) do
         bin.install "wardgate"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate_0.19.0_linux_arm64.tar.gz"
-      sha256 "de7706db1d62ba6a44ddc869bb861617f9aebbbd103e0ed84f3f9eff8f4790ee"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.20.0/wardgate_0.20.0_linux_arm64.tar.gz"
+      sha256 "d2abdd9aa859190c81b711072f7ca37b0b8af72277db12d0a741f62bf47bcdd5"
       define_method(:install) do
         bin.install "wardgate"
       end

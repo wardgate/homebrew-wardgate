@@ -5,21 +5,21 @@
 class WardgateExec < Formula
   desc "API gateway for AI agents - conclave executor"
   homepage "https://github.com/wardgate/wardgate"
-  version "0.18.0"
+  version "0.19.0"
   license "AGPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.18.0/wardgate-exec_0.18.0_darwin_amd64.tar.gz"
-      sha256 "5f7a816368abcca6d9b27ea4e22eda57e9c974be596dd5dc05611aa712786f4c"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-exec_0.19.0_darwin_amd64.tar.gz"
+      sha256 "767464bb041c291ea9bae24fb3a42b2f443664218aba576c42d245d72a802085"
 
       define_method(:install) do
         bin.install "wardgate-exec"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.18.0/wardgate-exec_0.18.0_darwin_arm64.tar.gz"
-      sha256 "e770abb5ee245a0771144f8c687b9ade796af8c29f8e2cd6e4f1e3d6be43b8b4"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-exec_0.19.0_darwin_arm64.tar.gz"
+      sha256 "b65050c9a76b87eee8af95a03de18de77d7e04b08802ca864aeab824958b1939"
 
       define_method(:install) do
         bin.install "wardgate-exec"
@@ -29,15 +29,15 @@ class WardgateExec < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.18.0/wardgate-exec_0.18.0_linux_amd64.tar.gz"
-      sha256 "494316a39b214a0a80fac65fc7d1d02383012cadbea7cec6b913ac6cfc852de7"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-exec_0.19.0_linux_amd64.tar.gz"
+      sha256 "9a65be98ee771d727e2277b8724ca3a0881d8be4b2b4f6d2033aeb4b8a2477f1"
       define_method(:install) do
         bin.install "wardgate-exec"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.18.0/wardgate-exec_0.18.0_linux_arm64.tar.gz"
-      sha256 "9f37b9cea4bb058f9c19c1a26e61d5ff1e55031e1ac406ae0e3e7d91fd0681cd"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-exec_0.19.0_linux_arm64.tar.gz"
+      sha256 "9c7fd32c181534e73dd1d08772d35abd74c35a70fa0612608b0201096c8a22b7"
       define_method(:install) do
         bin.install "wardgate-exec"
       end

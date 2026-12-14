@@ -5,21 +5,21 @@
 class WardgateProxy < Formula
   desc "API gateway for AI agents - local reverse proxy"
   homepage "https://github.com/wardgate/wardgate"
-  version "0.19.0"
+  version "0.20.0"
   license "AGPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-proxy_0.19.0_darwin_amd64.tar.gz"
-      sha256 "4fd664fb23bb446f1941668f24540335c2e9d01a89cffdc5bf9b7831f3d97c56"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.20.0/wardgate-proxy_0.20.0_darwin_amd64.tar.gz"
+      sha256 "4a468ca8df57673157e65d4ee0735c2b3079d45b98b03a0c5edc28739027d095"
 
       define_method(:install) do
         bin.install "wardgate-proxy"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-proxy_0.19.0_darwin_arm64.tar.gz"
-      sha256 "e70bcfe927460706435b1c8739237ce79c735a0ef67530c7599344b2fdef9dd1"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.20.0/wardgate-proxy_0.20.0_darwin_arm64.tar.gz"
+      sha256 "b61476cdfb1a6e2d323defae34c564ffbef393f8b78f6dd5d525c73001c21724"
 
       define_method(:install) do
         bin.install "wardgate-proxy"
@@ -29,15 +29,15 @@ class WardgateProxy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-proxy_0.19.0_linux_amd64.tar.gz"
-      sha256 "f1b0f23ed6d724c69e85fc0ee974e86d5504a01ac69b7e57d50e8f88c48f4e76"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.20.0/wardgate-proxy_0.20.0_linux_amd64.tar.gz"
+      sha256 "8edbc50c3ffe2d0206ff2b2af99cde85a33316b9a1509b3752ba0889c8889640"
       define_method(:install) do
         bin.install "wardgate-proxy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-proxy_0.19.0_linux_arm64.tar.gz"
-      sha256 "3429d2e8165669e4a320489b36b4faf9617b2c6779d70e1d8e097e407b2fde84"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.20.0/wardgate-proxy_0.20.0_linux_arm64.tar.gz"
+      sha256 "8ae8a4108f332622f0b68305be08f2f0e0f38cef9b9760e402fba6a665b8a5c0"
       define_method(:install) do
         bin.install "wardgate-proxy"
       end

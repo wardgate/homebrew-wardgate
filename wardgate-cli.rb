@@ -5,21 +5,21 @@
 class WardgateCli < Formula
   desc "API gateway for AI agents - CLI client"
   homepage "https://github.com/wardgate/wardgate"
-  version "0.18.0"
+  version "0.19.0"
   license "AGPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.18.0/wardgate-cli_0.18.0_darwin_amd64.tar.gz"
-      sha256 "932d388794a54e9d55c02ae5ae63197332c73702b90bc42e84373d7a8dbec037"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-cli_0.19.0_darwin_amd64.tar.gz"
+      sha256 "47b9f35b9b700f1fc571a4c8536c7e039cf3920597570fe1b4229f79a0b56b2d"
 
       define_method(:install) do
         bin.install "wardgate-cli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.18.0/wardgate-cli_0.18.0_darwin_arm64.tar.gz"
-      sha256 "6406f0a374761f073e415d340f61fd52f9c8a6a8a82b0d3790a21034cb1138db"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-cli_0.19.0_darwin_arm64.tar.gz"
+      sha256 "c78cf2c8ba7fe1648e3ee6ba762aa59113da4e88ff5c8d71d22d8ab273c93ab9"
 
       define_method(:install) do
         bin.install "wardgate-cli"
@@ -29,15 +29,15 @@ class WardgateCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.18.0/wardgate-cli_0.18.0_linux_amd64.tar.gz"
-      sha256 "f704e098068aa1cd6f4dd40da3842094182af215d33e98a37ef778a1d72347fa"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-cli_0.19.0_linux_amd64.tar.gz"
+      sha256 "cd9ee0e7c273f74f6652b602b198548cfff856d1fa67f15674675b08c7591344"
       define_method(:install) do
         bin.install "wardgate-cli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wardgate/wardgate/releases/download/v0.18.0/wardgate-cli_0.18.0_linux_arm64.tar.gz"
-      sha256 "765e68d4fe8872e2593684479b1b67503950fff4b962365422f6e3cb85c6b2af"
+      url "https://github.com/wardgate/wardgate/releases/download/v0.19.0/wardgate-cli_0.19.0_linux_arm64.tar.gz"
+      sha256 "0eb5099d0b241072f526e7d0a13847bbccb8b90967bd0662481fe0479d19fa37"
       define_method(:install) do
         bin.install "wardgate-cli"
       end
